@@ -173,5 +173,3 @@ Usefull attributes of `chassis`:
 * `noload_max_angular_speed`: Maximum angular speed of the chassis at no load condition.
 
 Check [chassis_test.py](https://github.com/mobotx/mobot/blob/master/mobot/mobot/_tests/chassis_test.py) for minimal example.
-
-Check [Demos](https://github.com/mobotx/mobot/tree/master/demos) for more examples.
