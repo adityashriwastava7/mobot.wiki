@@ -3,17 +3,11 @@
 1. Connect your mobile phone and laptop to a common network.
   - You can either turn on hotspot on your mobile phone and connect your laptop to that hotspot or you can connect both your laptop and mobile phone to any common hotspot.
 2. Open a terminal window on your laptop and run `mobot_spine`.
-  ![mobot_spine1](/assets/images/mobot_spine1.png)
+  ![mobot_spine1](./images/mobot_spine1.png)
 3. Open the **Mobot app** on your mobile phone, enter the ip address and port of mobot_spine and press connect.<br/>
-	<link rel="stylesheet" href="/assets/main.css">
-	<div class="row">
-		<div class="column_30">
-			<img src="/assets/images/app_screenshot1.jpg" alt="app_screenshot1" style="width:100%">
-		</div>
-		<div class="column_70">
-			<img src="/assets/images/mobot_spine2.png" alt="mobot_spine2" style="width:100%">
-		</div>
-	</div> 
+
+|   ![app_screenshot1](./images/app_screenshot1.jpg) |  ![mobot_spine2.png](./images/mobot_spine2.png) |
+|:--------------------------------------------------:|:-----------------------------------------------:|
 
 ## Running some tests to see every thing is working
 
@@ -24,7 +18,7 @@
    $ mobot_accelerometer_test
    ```
 2. You should see accelerometer data printing on your terminal.<br/>
-   ![mobot_accelerometer_test](/assets/images/mobot_accelerometer_test.png)
+   ![mobot_accelerometer_test](./images/mobot_accelerometer_test.png)
 3. In the mobot app you will notice that dot next to Imu turn green from red.
   - **Green:** Streaming
   - **Red:** Not Streaming
@@ -49,7 +43,7 @@ Similarly you can run `mobot_magnetometer_test` and `mobot_gyroscope_test` to se
   $ mobot_camera_test
   ```
 2. A window should pop up displaying the image stream and terminal should display the frame number received.<br/>
-   ![mobot_camera_test](/assets/images/mobot_camera_test.png)
+   ![mobot_camera_test](./images/mobot_camera_test.png)
 3. To exit press ctrl+c
 
 ### Chassis Test
@@ -59,7 +53,7 @@ Similarly you can run `mobot_magnetometer_test` and `mobot_gyroscope_test` to se
   $ mobot_chassis_test
   ```
 2. Your terminal should display keys to move and turn the robot.<br/>
-   ![mobot_chassis_test](/assets/images/mobot_chassis_test.png)
+   ![mobot_chassis_test](./images/mobot_chassis_test.png)
 3. Use your keyboard to move and turn the robot.
 4. To exit press ctrl+c
 
