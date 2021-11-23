@@ -7,7 +7,7 @@
 3. Open the **Mobot app** on your mobile phone, enter the ip address and port of mobot_spine and press connect.<br/>
 
 <p align="center">
-  <img src="./images/app_screenshot1.jpg" alt="app_screenshot1" width=50%/>
+  <img src="./images/app_screenshot1.jpg" alt="app_screenshot1" width=30%/>
 </p>
 
 ## Running some tests to see every thing is working
