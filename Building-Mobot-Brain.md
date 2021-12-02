@@ -164,12 +164,13 @@ self.chassis.enable()
 ```
 
 Usefull methods of `chassis`:
-* `set_cmdvel(v=0, w=0)`: v & w are linear and angular velocity in m/s and rad/sec respectively.
+* `set_cmdvel(v=0, w=0)`: v & w are linear and angular velocity in m/s and rad/s respectively.
+* `set_wheel_velocity(wr=0, wl=0)`: wr & wl are angular velocity in rad/s of right and left wheel respectively.
 
 Usefull attributes of `chassis`:
-* `bounding_radius`: Bounding radius of the chassis.
-* `bounding_height`: Bounding height of the chassis.
-* `noload_max_linear_speed`: Maximum linear speed of the chassis at no load condition.
-* `noload_max_angular_speed`: Maximum angular speed of the chassis at no load condition.
+* `wheel_diameter`: Diameter of the drive wheel in m.
+* `wheel_to_wheel_seperation`: Distence between driving wheel in m.
+* `max_wheel_speed`: Maximum angular wheel speed in rad/s.
+* `min_wheel_speed`: Minimum angular wheel speed in rad/s.
 
 Check [chassis_test.py](https://github.com/mobotx/mobot/blob/master/mobot/mobot/_tests/chassis_test.py) for minimal example.
