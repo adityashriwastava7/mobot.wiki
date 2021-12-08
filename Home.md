@@ -1,4 +1,4 @@
-# Quick Start Guide
+# Quick Start Guide [v0.1.2] 
 
 ## Establishing communication between your mobile phone and laptop.
 
