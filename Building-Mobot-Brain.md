@@ -168,9 +168,9 @@ Usefull methods of `chassis`:
 * `set_wheel_velocity(wr=0, wl=0)`: wr & wl are angular velocity in rad/s of right and left wheel respectively.
 
 Usefull attributes of `chassis`:
-* `wheel_diameter`: Diameter of the drive wheel in m.
-* `wheel_to_wheel_seperation`: Distence between driving wheel in m.
-* `max_wheel_speed`: Maximum angular wheel speed in rad/s.
-* `min_wheel_speed`: Minimum angular wheel speed in rad/s.
+* `WHEEL_DIAMETER`: Diameter of the drive wheel in m.
+* `WHEEL_TO_WHEEL_SEPERATION`: Distence between driving wheel in m.
+* `MAX_WHEEL_SPEED`: Maximum angular wheel speed in rad/s.
+* `MIN_WHEEL_SPEED`: Minimum angular wheel speed in rad/s.
 
 Check [chassis_test.py](https://github.com/mobotx/mobot/blob/master/mobot/mobot/_tests/chassis_test.py) for minimal example.
