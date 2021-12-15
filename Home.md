@@ -45,7 +45,7 @@ Similarly you can run `mobot_magnetometer_test` and `mobot_gyroscope_test` to se
   ```bash
   $ mobot_camera_test
   ```
-2. A window should pop up displaying the image stream and terminal should display the frame number received.<br/>
+2. You should see the camera frames being received on your terminal.<br/>
    ![mobot_camera_test](./images/mobot_camera_test.png)
 3. To exit press ctrl+c
 
@@ -59,8 +59,6 @@ Similarly you can run `mobot_magnetometer_test` and `mobot_gyroscope_test` to se
    ![mobot_chassis_test](./images/mobot_chassis_test.png)
 3. Use your keyboard to move and turn the robot.
 4. To exit press ctrl+c
-
-Or you can run `mobot_teleop` to move and turn the robot while viewing the camera stream.
 
 ## Some Terminology
 
